@@ -4,7 +4,7 @@
 
 A multi-label deep learning pipeline built with **PyTorch** and **pydicom** to detect and classify acute intracranial hemorrhage subtypes from raw head CT DICOM scans. It features 3-channel Hounsfield Unit (HU) windowing, leakage-free patient-level splitting, class-imbalance weighting, precision-recall threshold calibration, mixed precision (`torch.amp`) training, and **Grad-CAM** visual explainability.
 
-![Grad-CAM Brain Bleed Localization](gradcam_brain_bleed_v2.png)
+![Grad-CAM Brain Bleed Localization](gradcam_brain_bleed_v2.png) 
 
 ---
 
